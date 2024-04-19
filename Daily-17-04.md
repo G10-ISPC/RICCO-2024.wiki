@@ -1,18 +1,13 @@
-# Bienvenidos/as a RICCO-2024 wiki!
+Realizamos la distribución de tareas y cada integrante creo su rama en Github. 
 
-## **Nuestro Equipo:**
-> Micaela Ines Juarez Manescotto -_Scrum master Sprint 1_
-
-> Félix Antonio Figueroa -_Scrum master Sprint 2_
-
-> Laura Patricia Cruz -_Developer team_
-
-> Ernesto Agustin Cevasco -_Developer team_
-
-> Mariana Cos -_Developer team_
-
-> Dalma Florencia del Valle Ponce -_Developer team_
-
-> Carla Elizabeth Árevalo -_Developer team_
-
-> Delfina Aricoma -_Developer team_
+Tareas Principales:
+_* Creación Kanban._
+_* Creación Milestone._
+_* Creación wiki y registro de primera dailys._
+_* Daily siguientes._
+_* Readme._
+_* Mapa sitio._
+_* Documento IEEE 830._
+_* Control de Documentación._
+_* Issues escribirlas en planilla._
+_* Creación de Labbel._
