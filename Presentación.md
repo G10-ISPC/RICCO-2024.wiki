@@ -1,20 +1,20 @@
 # Bienvenidos/as a RICCO-2024 wiki!
 
 ## **Nuestro Equipo:**
-### > Micaela Ines Juarez Manescotto - Scrum master Sprint 1
+> Micaela Ines Juarez Manescotto -_Scrum master Sprint 1_
 
-> Félix Antonio Figueroa - Scrum master Sprint 2
+> Félix Antonio Figueroa -_Scrum master Sprint 2_
 
-> Laura Patricia Cruz - Developer team
+> Laura Patricia Cruz -_Developer team_
 
-> Ernesto Agustin Cevasco - Developer team
+> Ernesto Agustin Cevasco -_Developer team_
 
-> Mariana Cos - Developer team
+> Mariana Cos -_Developer team_
 
-> Dalma Florencia del Valle Ponce - Developer team
+> Dalma Florencia del Valle Ponce -_Developer team_
 
-> Carla Elizabeth Árevalo - Developer team
+> Carla Elizabeth Árevalo -_Developer team_
 
-> Delfina Aricoma - Developer team
+> Delfina Aricoma -_Developer team_
 
-> Melisa Gulle - Developer team
+> Melisa Gulle -_Developer team_
