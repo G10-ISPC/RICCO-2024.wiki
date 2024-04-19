@@ -1,6 +1,6 @@
 # Bienvenidos/as a **RICCO-2024** wiki!
 
-**## Nuestro Equipo:**
+## **Nuestro Equipo:**
 ### * Micaela Ines Juarez Manescotto, Scrum master Sprint 1
 
 ### * Félix Antonio Figueroa, Scrum master Sprint 2
