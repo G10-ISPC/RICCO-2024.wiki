@@ -3,7 +3,7 @@ Se avanzó en la plantilla de historias de usuarios y se planteó lo que se ver�
 
 * _Se escribieron tareas e Historias de usuarios._
 
-* _Se crearon Labels que se requieren por ahora. _
+* _Se crearon Labels que se requieren por ahora._
 
 * _Falta actualizar el Product Backlog._
 
