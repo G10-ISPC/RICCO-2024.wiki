@@ -2,22 +2,22 @@ Realizamos la distribución de tareas y cada integrante creo su rama en Github.
 
 Tareas Principales:
 
-_* Creación Kanban._
+* _Creación Kanban._
 
-_* Creación Milestone._
+* _Creación Milestone._
 
-_* Creación wiki y registro de primera dailys._
+* _Creación wiki y registro de primera dailys._
 
-_* Daily siguientes._
+* _Daily siguientes._
 
-_* Readme._
+* _Readme._
 
-_* Mapa sitio._
+* _Mapa sitio._
 
-_* Documento IEEE 830._
+* _Documento IEEE 830._
 
-_* Control de Documentación._
+* _Control de Documentación._
 
-_* Issues escribirlas en planilla._
+* _Issues escribirlas en planilla._
 
-_* Creación de Labbel._
+* _Creación de Labbel._
