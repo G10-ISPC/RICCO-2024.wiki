@@ -1,4 +1,4 @@
-En el día de la fecha, 14 de Abril del 2024, nos reunimos para realizar la Ceremonia Planning, utilizando estrategias de Scrum.
+### Con fecha 14 de Abril del 2024, nos reunimos para realizar la Ceremonia Planning, utilizando la metodología Scrum.
 
 Los Integrantes que estuvieron presentes fueron:
 Arévalo, Aricoma, Cos, Cruz, Juárez Manescotto, Cevasco, Gulle, Ponce, Figueroa.
