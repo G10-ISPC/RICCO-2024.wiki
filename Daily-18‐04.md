@@ -29,7 +29,10 @@ Temas Tratados
 Próximos Pasos
 
 •	Finalizar la elaboración de la plantilla de historias de usuario y definir las tareas restantes.
+
 •	Continuar con la actualización del Product Backlog en base a las nuevas definiciones de las historias de usuario.
+
 •	Organizar y coordinar la reunión de planning para evaluar y planificar el nuevo desarrollo del e-commerce y el carrito de compras.
+
 •	Mantener una comunicación fluida y regular entre los miembros del equipo para garantizar la coordinación y el progreso del proyecto.
 
