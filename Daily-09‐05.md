@@ -4,7 +4,7 @@ Laura Cruz, Micaela Juarez Manescotto, Carla Arevalo, Delfina Aricoma, Antonio F
 
 # Agenda:
 
->  Modificación del Product Backlog y Sprint Backlog para Sprint 1.
+* Modificación del Product Backlog y Sprint Backlog para Sprint 1.
    > Se discutió y finalizó la modificación del Product Backlog para reflejar los cambios necesarios para Sprint 1.
    > Se actualizó el Sprint Backlog con las tareas correspondientes.
 
