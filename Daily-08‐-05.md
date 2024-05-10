@@ -1,5 +1,3 @@
-# Minuta - Reunión del 8 de mayo de 2024
-
 ## Asistentes:
 
 Laura Cruz, Micaela Juarez Manescotto, Carla Arevalo, Delfina Aricoma, Antonio Figueroa, Ernesto Cevasco, Dalma Ponce, Melisa Gulle, Mariana Cos.
