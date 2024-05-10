@@ -13,8 +13,7 @@ Product Owner: Profesores ISPC - TSDWAD
 Documentación:
 
 El detalle de los roles asignados se encuentra documentado en el documento IEEE830, disponible en el siguiente enlace: 
-***
-https://docs.google.com/document/d/1dN6rLEwTjLLLh14lXicI2jgeqaGbKNFp/edit
+> https://docs.google.com/document/d/1dN6rLEwTjLLLh14lXicI2jgeqaGbKNFp/edit
 
 Historias de Usuario y Product Backlog:
 
@@ -26,4 +25,4 @@ Repositorio y Organización:
 
 Tablero de Proyectos:
 
-Las tareas designadas durante la ceremonia de planning se encuentran reflejadas en el tablero de proyectos, disponible en el siguiente enlace: > https://github.com/orgs/G10-ISPC/projects/8
+Las tareas designadas durante la ceremonia de planning se encuentran reflejadas en el tablero de proyectos, disponible en el siguiente enlace:  > https://github.com/orgs/G10-ISPC/projects/8
