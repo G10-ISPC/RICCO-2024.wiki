@@ -15,4 +15,4 @@ Se ha avanzado en la creación de los componentes necesarios para el proyecto.
 Se revisaron los requerimientos detallados y se asignaron responsables para cada tarea.
 
 * Avance en la creación del proyecto en Django.
-Se inició el proyecto en Django.
+    * Se inició el proyecto en Django.
