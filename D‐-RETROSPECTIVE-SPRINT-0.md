@@ -15,7 +15,7 @@ En esta retrospectiva, evaluaremos en detalle el desarrollo del Sprint 0, identi
 * Melisa Gulle
 * Mariana Cos
 
-****Aspectos positivos
+**Aspectos positivos**
 * Metodología Scrum: La distribución clara de roles facilitó la colaboración y la toma de decisiones.
 * Enfoque en los Objetivos del Sprint: El equipo se mantuvo enfocado en los objetivos establecidos, priorizando y completando tareas de manera eficiente.
 * Reuniones efectivas: Las reuniones diarias, la planificación y la revisión del sprint se llevaron a cabo de manera eficiente, manteniendo al equipo enfocado y permitiendo adaptaciones rápidas.
