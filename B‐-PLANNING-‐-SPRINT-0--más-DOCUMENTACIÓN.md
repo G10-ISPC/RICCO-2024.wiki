@@ -16,7 +16,7 @@ Documentación:
 
 El detalle de los roles asignados se encuentra documentado en el documento IEEE830, disponible en el siguiente enlace: https://docs.google.com/document/d/1dN6rLEwTjLLLh14lXicI2jgeqaGbKNFp/edit
 
-Historias de Usuario y Sprint Backlog 1:
+Historias de Usuario y Product Backlog:
 
 Las historias de usuario y el Product Backlog para este sprint se encuentran disponibles en el siguiente enlace: https://docs.google.com/spreadsheets/d/1h1n7seUc1f2_NYcM1_YdPUjXKIfZG4Lv/edit#gid=379219687
 
