@@ -7,7 +7,7 @@
 
 > Laura Patricia Cruz -_Developer team_
 
-> Ernesto Agustin Cevasco -_Developer team_
+> Ernesto Agustin Cevasco -_Developer team_(SE DA DE BAJA HASTA EL PROXIMO SEMESTRE,POR MOTIVOS ADMINISTRATIVOS)
 
 > Mariana Cos -_Developer team_
 
