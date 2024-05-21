@@ -9,3 +9,5 @@ En el día de la fecha nos reunimos para realizar la revisión de las correccion
 * Para concluir la reunión, el equipo llevó a cabo una retrospectiva, durante la cual, el equipo reflexionó sobre el Sprint anterior, identificando lo que funcionó bien y lo que podría mejorarse.
 
 La reunión diaria se convirtió en una sesión extendida y muy productiva, abordando no solo la sincronización diaria, sino también revisando y mejorando las correcciones del Sprint 1, planificando efectivamente el Sprint 2, asignando las nuevas historias de usuario, y reflexionando sobre el trabajo realizado para continuar mejorando.
+
+Participaron:  Arévalo, Aricoma, Cos, Cruz, Figueroa, Juárez Manescotto, Gulle y Ponce.
